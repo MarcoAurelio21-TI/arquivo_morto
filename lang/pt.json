@@ -1,0 +1,9 @@
+{
+  "app.title": "ARQUIVO MORTO",
+  "search.placeholder": "> buscar id, título ou palavra-chave...",
+  "btn.log": "LOG", "btn.timeline": "LINHA DO TEMPO", "btn.map": "MAPA",
+  "btn.interrogate": "INTERROGAR", "btn.tools": "FERRAMENTAS", "btn.trash": "LIXEIRA",
+  "btn.report": "RELATÓRIO", "btn.help": "AJUDA", "btn.terminal": "TERMINAL",
+  "msg.denied": "ACESSO NEGADO", "msg.unlocked": "ACESSO LIBERADO",
+  "msg.cooldown": "SISTEMA EM COOLDOWN", "msg.locked": "BLOQUEADO"
+}

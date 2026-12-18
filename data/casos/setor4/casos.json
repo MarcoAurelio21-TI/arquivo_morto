@@ -1,0 +1,257 @@
+{
+  "titulo": "Incidente no Setor 4",
+  "arquivos": [
+    {
+      "id": "AUD-001",
+      "titulo": "Relatório de Incidente",
+      "autor": "Auditoria Interna",
+      "data": "01/03/2024",
+      "classificacao": "PÚBLICO",
+      "status_inicial": "aberto",
+      "conteudo": "RELATÓRIO DE INCIDENTE — SETOR 4\n\nNa madrugada de 01/03/2024, o servidor 04-B registrou atividade anômala. O acesso à sala de arquivos foi interrompido às 03:17.\n\nO Protocolo Cinza foi acionado.\n\nInvestigue os registros e descubra quem ordenou a operação.",
+      "palavras_chave": ["setor4", "incidente", "servidor", "protocolo"]
+    },
+    {
+      "id": "AUD-002",
+      "titulo": "Log do Servidor 04-B",
+      "autor": "Sistema",
+      "data": "01/03/2024",
+      "classificacao": "RESTRITO",
+      "status_inicial": "bloqueado",
+      "senha": "protocolo",
+      "dica": "A palavra-chave está no relatório de incidente (AUD-001).",
+      "conteudo": "LOG 04-B\n\n03:15 — login anômalo\n03:17 — acesso à pasta CINZA\n03:22 — cópia de 4 arquivos\n03:25 — logout\n\nSenha do próximo arquivo: cinza2024",
+      "palavras_chave": ["log", "servidor", "04-b", "protocolo"]
+    },
+    {
+      "id": "AUD-003",
+      "titulo": "Ordem do Protocolo Cinza",
+      "autor": "Diretoria",
+      "data": "28/02/2024",
+      "classificacao": "CONFIDENCIAL",
+      "status_inicial": "bloqueado",
+      "senha": "cinza2024",
+      "dica": "A senha estava no Log do Servidor 04-B (AUD-002).",
+      "conteudo": "ORDEM DO PROTOCOLO CINZA\n\nÀs 03:00 de 01/03, o Protocolo Cinza será acionado no Setor 4.\n\nObjetivo: apagar registros da pasta CINZA.\n\nResponsável: Diretoria, sob ordem verbal.\n\nTestemunha: Marta Vilela.",
+      "palavras_chave": ["protocolo", "cinza", "ordem", "diretoria", "marta"]
+    },
+    {
+      "id": "AUD-004",
+      "titulo": "Transmissão Corrompida",
+      "autor": "Desconhecido",
+      "data": "01/03/2024",
+      "classificacao": "RESTRITO",
+      "status_inicial": "bloqueado",
+      "checksum_correto": "a1b2c3",
+      "dica": "O checksum correto é a1b2c3. Peça ajuda à Marta (interrogatório).",
+      "trechos_corrompidos": [
+        { "texto": "O operador usou o terminal 04-B", "palavra_chave": "operador" }
+      ],
+      "conteudo": "TRANSMISSÃO CORROMPIDA\n\n[bloco 1] O acesso veio de dentro.\n[bloco 2] O operador usou o terminal 04-B.\n[bloco 3] A ordem final foi verbal. Ninguém assinou.\n\nConclusão: o Protocolo Cinza foi ordem da Diretoria.",
+      "palavras_chave": ["corrompido", "transmissao", "checksum", "operador"]
+    },
+    {
+      "id": "AUD-005",
+      "titulo": "Arquivo de Validação TOTP",
+      "autor": "Sistema",
+      "data": "01/03/2024",
+      "classificacao": "CONFIDENCIAL",
+      "status_inicial": "bloqueado",
+      "totp_seed": "setor4",
+      "dica": "A semente é o nome do setor. Use a ferramenta TOTP (⚒ FERRAMENTAS).",
+      "conteudo": "VALIDAÇÃO TOTP ACEITA.\n\nEste arquivo prova que um código foi gerado por alguém com acesso à semente.\n\nO código só podia ser gerado pelo operador do 04-B.\n\nO operador é Marta Vilela.",
+      "palavras_chave": ["totp", "validacao", "marta"]
+    },
+    {
+      "id": "AUD-006",
+      "titulo": "Entrevista de Marta",
+      "autor": "Auditoria Interna",
+      "data": "02/03/2024",
+      "classificacao": "RESTRITO",
+      "status_inicial": "bloqueado",
+      "pergunta_seguranca": {
+        "pergunta": "Quem ordenou o Protocolo Cinza?",
+        "opcoes": [
+          { "texto": "Marta Vilela", "correta": false },
+          { "texto": "A Diretoria", "correta": true },
+          { "texto": "Auditoria Interna", "correta": false },
+          { "texto": "Ameaça externa", "correta": false }
+        ]
+      },
+      "conteudo": "ENTREVISTA DE MARTA\n\nMarta afirma que apenas executou uma ordem verbal da Diretoria.\n\n\"Eu não escolhi. Fui escolhida.\"\n\nConfirmado: a Diretoria ordenou o Protocolo Cinza.",
+      "palavras_chave": ["entrevista", "marta", "diretoria"]
+    },
+    {
+      "id": "AUD-007",
+      "titulo": "Mensagem Cifrada",
+      "autor": "Desconhecido",
+      "data": "01/03/2024",
+      "classificacao": "RESTRITO",
+      "status_inicial": "aberto",
+      "cifra": "rot13",
+      "conteudo": "B CEBGBPBYB PVANM É ERNY. N QVERGBEVN BEBQABH N BCRENÇÃB. HFR N FRAN cebgbpbyb.",
+      "palavras_chave": ["cifrada", "rot13", "mensagem"]
+    },
+    {
+      "id": "AUD-008",
+      "titulo": "Diário em Base64",
+      "autor": "Operador do 04-B",
+      "data": "01/03/2024",
+      "classificacao": "RESTRITO",
+      "status_inicial": "aberto",
+      "cifra": "base64",
+      "conteudo": "VmVyZGFkZWlybw==",
+      "palavras_chave": ["diario", "base64", "operador"]
+    },
+    {
+      "id": "AUD-009",
+      "titulo": "Áudio Vazado",
+      "autor": "Desconhecido",
+      "data": "01/03/2024",
+      "classificacao": "RESTRITO",
+      "status_inicial": "aberto",
+      "waveform": {
+        "duracao": 60,
+        "segmentos": [
+          { "inicio": 0, "fim": 15, "texto": "Alô? O servidor 04-B caiu." },
+          { "inicio": 15, "fim": 30, "texto": "Protocolo Cinza acionado. Ninguém pode saber." },
+          { "inicio": 30, "fim": 45, "texto": "Apaguem a pasta CINZA antes das 04:00." },
+          { "inicio": 45, "fim": 60, "texto": "A ordem veio da Diretoria. Não tem assinatura." }
+        ]
+      },
+      "conteudo": "Áudio vazado do servidor 04-B.\n\nClique em WAVEFORM para ouvir os segmentos.",
+      "palavras_chave": ["audio", "vazado", "waveform"]
+    },
+    {
+      "id": "AUD-010",
+      "titulo": "Registro Anômalo",
+      "autor": "Sistema",
+      "data": "01/03/2024",
+      "classificacao": "RESTRITO",
+      "status_inicial": "aberto",
+      "linha_anomala": 4,
+      "falso": true,
+      "conteudo": "REGISTRO ANÔMALO\n\nLinha 1: operação normal.\nLinha 2: operação normal.\nLinha 3: ACESSO NÃO AUTORIZADO — ESTA LINHA É A ANOMALIA.\nLinha 4: operação normal.\n\nEste documento é suspeito (pode ter sido adulterado).",
+      "palavras_chave": ["anomalia", "registro", "falso"]
+    },
+    {
+      "id": "AUD-011",
+      "titulo": "Arquivo Deletado",
+      "autor": "Desconhecido",
+      "data": "01/03/2024",
+      "classificacao": "CONFIDENCIAL",
+      "status_inicial": "bloqueado",
+      "deletado": true,
+      "conteudo": "ARQUIVO RECUPERADO\n\nA pasta CINZA foi deletada às 03:25.\n\nO operador do 04-B (Marta Vilela) executou a ordem.\n\nA Diretoria autorizou verbalmente.\n\nAqui está a prova final.",
+      "palavras_chave": ["deletado", "recuperado"]
+    },
+    {
+      "id": "AUD-012",
+      "titulo": "Fragmento Oculto",
+      "autor": "Sistema",
+      "data": "01/03/2024",
+      "classificacao": "CONFIDENCIAL",
+      "status_inicial": "aberto",
+      "oculto_na_lista": true,
+      "revelar_apos_lidos": 3,
+      "conteudo": "FRAGMENTO OCULTO\n\nVocê leu os primeiros arquivos. Este fragmento aparece só depois de 3 leituras.\n\nA verdade: a Diretoria ordenou, Marta executou.\n\nO Protocolo Cinza foi um acobertamento.",
+      "palavras_chave": ["oculto", "fragmento", "verdade"]
+    },
+    {
+      "id": "AUD-013",
+      "titulo": "Versão Antiga",
+      "autor": "Desconhecido",
+      "data": "28/02/2024",
+      "classificacao": "RESTRITO",
+      "status_inicial": "aberto",
+      "variants": {
+        "v1_original": "O Protocolo Cinza foi acionado por engano.",
+        "v2_editada": "O Protocolo Cinza foi acionado por ordem da Diretoria."
+      },
+      "conteudo": "Compare as duas versões deste documento (botão VARIANTES).",
+      "palavras_chave": ["variantes", "versao", "antiga"]
+    },
+    {
+      "id": "AUD-014",
+      "titulo": "Flashback",
+      "autor": "Memória",
+      "data": "15/02/2024",
+      "classificacao": "CONFIDENCIAL",
+      "status_inicial": "aberto",
+      "flashback": true,
+      "conteudo": "FLASHBACK\n\nVocê se lembra: em 15/02, ouviu alguém dizer \"o Protocolo Cinza vai acontecer no Setor 4\".\n\nNão era um boato. Era uma ordem.",
+      "palavras_chave": ["flashback", "memoria"]
+    }
+  ],
+  "personagens": [
+    {
+      "nome": "Marta Vilela",
+      "cargo": "Operadora do 04-B",
+      "cracha": "04-B-001",
+      "status": "Sob investigação",
+      "ascii": "  (o_o)  "
+    },
+    {
+      "nome": "Diretor",
+      "cargo": "Diretoria",
+      "cracha": "DIR-0001",
+      "status": "Não identificado",
+      "ascii": "  (x_x)  "
+    }
+  ],
+  "interrogatorios": [
+    {
+      "id": "marta",
+      "nome": "Marta Vilela",
+      "ascii": "  (o_o)  ",
+      "perguntas": [
+        { "id": "q1", "texto": "O que aconteceu no Setor 4?", "resposta": "Uma operação foi executada às 03:00. Eu só recebi a ordem.", "requer": [] },
+        { "id": "q2", "texto": "Quem te deu a ordem?", "resposta": "A Diretoria. Verbalmente. Ninguém assinou nada.", "requer": ["AUD-001"] },
+        { "id": "q3", "texto": "Você conhece o Protocolo Cinza?", "resposta": "Sim. Foi acionado para apagar a pasta CINZA do servidor 04-B.", "requer": ["AUD-003"], "libera": "AUD-011" },
+        { "id": "q4", "texto": "Você pode me ajudar a recuperar os arquivos?", "resposta": "Sim. Eu escondi uma cópia. Está na lixeira. Procure AUD-011.", "requer": ["AUD-004"], "libera": "AUD-011" }
+      ]
+    },
+    {
+      "id": "diretor",
+      "nome": "Diretor",
+      "ascii": "  (x_x)  ",
+      "perguntas": [
+        { "id": "q1", "texto": "O senhor ordenou o Protocolo Cinza?", "resposta": "Não tenho comentários.", "requer": [] },
+        { "id": "q2", "texto": "Por que apagar os registros?", "resposta": "Não há registros para apagar. O que houve, houve.", "requer": ["AUD-002"] },
+        { "id": "q3", "texto": "Confessa?", "resposta": "Não há confissão sem prova. Traga a prova final.", "requer": ["AUD-003", "AUD-004"] }
+      ]
+    }
+  ],
+  "eventos": [
+    { "hora": "28/02 23:00", "titulo": "Ordem verbal", "desc": "Diretoria ordena o Protocolo Cinza." },
+    { "hora": "01/03 03:00", "titulo": "Operação", "desc": "Marta executa a ordem no 04-B." },
+    { "hora": "01/03 03:17", "titulo": "Interrupção", "desc": "Sala de arquivos fecha." },
+    { "hora": "01/03 03:22", "titulo": "Cópia", "desc": "4 arquivos são copiados." },
+    { "hora": "01/03 03:25", "titulo": "Limpeza", "desc": "Pasta CINZA é deletada." },
+    { "hora": "02/03 09:00", "titulo": "Auditoria", "desc": "Auditoria interna inicia investigação." }
+  ],
+  "eventos_oficiais": [
+    { "hora": "01/03 03:00", "titulo": "Manutenção", "desc": "Manutenção programada no Setor 4." },
+    { "hora": "01/03 06:00", "titulo": "Normalização", "desc": "Sistema volta ao normal." }
+  ],
+  "conexoes": [
+    { "de": "AUD-001", "para": "AUD-002" },
+    { "de": "AUD-002", "para": "AUD-003" },
+    { "de": "AUD-003", "para": "AUD-006" },
+    { "de": "AUD-004", "para": "AUD-011" },
+    { "de": "AUD-005", "para": "AUD-006" },
+    { "de": "AUD-007", "para": "AUD-003" },
+    { "de": "AUD-009", "para": "AUD-003" },
+    { "de": "AUD-013", "para": "AUD-003" }
+  ],
+  "crachas": [
+    { "id": "04-B-001", "nome": "Marta Vilela", "cargo": "Operadora", "status": "Sob investigação" },
+    { "id": "DIR-0001", "nome": "Diretor", "cargo": "Diretoria", "status": "Não identificado" }
+  ],
+  "memorias": [
+    { "id": "m1", "ordem": 1, "texto": "Em 15/02, ouvi um rumor sobre o Protocolo Cinza." },
+    { "id": "m2", "ordem": 2, "texto": "Em 28/02, vi a Diretoria reunida em sigilo." },
+    { "id": "m3", "ordem": 3, "texto": "Em 01/03, o 04-B registrou atividade às 03:00." },
+    { "id": "m4", "ordem": 4, "texto": "Em 02/03, a Auditoria começou a investigar." }
+  ]
+}

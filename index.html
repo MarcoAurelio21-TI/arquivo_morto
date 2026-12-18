@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0a0c0d" />
+  <title>SINAL MORTO // v3.01</title>
+  <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%230a0c0d'/%3E%3Crect x='3' y='3' width='10' height='10' fill='none' stroke='%234af626' stroke-width='1.5'/%3E%3C/svg%3E" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="theme-green">
+
+  <!-- BOOT -->
+  <div id="boot-screen" class="boot-screen">
+    <div class="boot-box">
+      <div id="boot-lines"></div>
+      <button id="boot-enter" class="btn btn-primary boot-btn" type="button" hidden>ACESSAR SERVIDOR</button>
+    </div>
+  </div>
+
+  <!-- TOPBAR -->
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">▣</span>
+      <span class="brand-name" id="brand-name">SISTEMA SINAL MORTO <span class="brand-ver">// v3.01</span></span>
+    </div>
+    <div class="topbar-right">
+      <div class="progress"><span>ARQUIVOS:</span><span id="progress-count" class="progress-count">0 / 0</span></div>
+      <span id="speedrun-timer" class="speedrun-timer" hidden>⏱ 00:00</span>
+      <span id="hardcore-badge" class="hardcore-badge" hidden>⚔ DIFÍCIL</span>
+      <span id="hacker-badge" class="hardcore-badge" hidden>⌨ HACKER</span>
+      <span id="countdown-banner" class="countdown-banner" hidden></span>
+      <button id="btn-sound" class="btn-ghost" type="button">♪ ON</button>
+      <button id="btn-settings" class="btn-ghost" type="button">⚙</button>
+      <button id="btn-reset" class="btn-ghost btn-danger" type="button">RESETAR</button>
+    </div>
+  </header>
+
+  <!-- SUBBAR -->
+  <div class="subbar">
+    <button id="btn-log" class="btn-ghost" type="button">▤ LOG</button>
+    <button id="btn-timeline" class="btn-ghost" type="button">⏱ LINHA DO TEMPO</button>
+    <button id="btn-map" class="btn-ghost" type="button">◈ MAPA</button>
+    <button id="btn-interrogate" class="btn-ghost" type="button">👤 INTERROGAR</button>
+    <button id="btn-tools" class="btn-ghost" type="button">⚒ FERRAMENTAS</button>
+    <button id="btn-trash" class="btn-ghost" type="button">🗑 LIXEIRA</button>
+    <button id="btn-export" class="btn-ghost" type="button">⇩ EXPORTAR</button>
+    <button id="btn-import" class="btn-ghost" type="button">⇧ IMPORTAR</button>
+    <input type="file" id="import-file" accept="application/json,.json" hidden />
+    <button id="btn-terminal" class="btn-ghost" type="button">▸ TERMINAL</button>
+    <button id="btn-compare" class="btn-ghost" type="button">⇄ COMPARAR</button>
+    <button id="btn-deduce" class="btn-ghost" type="button">▣ DEDUZIR</button>
+    <button id="btn-report" class="btn-ghost" type="button">📄 RELATÓRIO</button>
+    <button id="btn-help" class="btn-ghost" type="button">? AJUDA</button>
+    <span class="subbar-info" id="subbar-info">v3.01</span>
+  </div>
+
+  <!-- WORKSPACE -->
+  <main class="workspace">
+    <nav class="mobile-tabs">
+      <button type="button" class="mobile-tab active" data-panel="sidebar">DIRETÓRIO</button>
+      <button type="button" class="mobile-tab" data-panel="reader">DOC</button>
+      <button type="button" class="mobile-tab" data-panel="notes">NOTAS</button>
+    </nav>
+
+    <aside class="panel sidebar">
+      <h2 class="panel-title">DIRETÓRIO / CASO</h2>
+      <div class="search-box">
+        <input id="search-input" type="text" placeholder="> buscar id, título ou palavra-chave..." autocomplete="off" spellcheck="false" />
+      </div>
+      <div id="search-hint" class="search-hint">› busca por id, título ou palavra-chave</div>
+      <div class="filters">
+        <select id="filter-status">
+          <option value="todos">STATUS: TODOS</option>
+          <option value="aberto">ABERTO</option>
+          <option value="lido">LIDO</option>
+          <option value="bloqueado">BLOQUEADO</option>
+        </select>
+        <select id="filter-class">
+          <option value="todas">CLASSIF.: TODAS</option>
+          <option value="PÚBLICO">PÚBLICO</option>
+          <option value="RESTRITO">RESTRITO</option>
+          <option value="CONFIDENCIAL">CONFIDENCIAL</option>
+        </select>
+        <select id="filter-tag"><option value="">TAG: TODAS</option></select>
+        <select id="sort-by">
+          <option value="id-asc">ID (A-Z)</option>
+          <option value="id-desc">ID (Z-A)</option>
+          <option value="data-desc">DATA (RECENTE)</option>
+          <option value="data-asc">DATA (ANTIGA)</option>
+        </select>
+      </div>
+      <div class="sidebar-tools">
+        <button id="btn-history" class="btn-ghost" type="button">↺ BUSCAS</button>
+        <button id="btn-cards" class="btn-ghost" type="button">▤ FICHAS</button>
+        <button id="btn-badges" class="btn-ghost" type="button">◈ CRACHÁS</button>
+        <button id="btn-folders" class="btn-ghost" type="button">📁 PASTAS</button>
+      </div>
+      <ul id="file-list" class="file-list"></ul>
+      <div class="sidebar-footer"><span id="case-title">—</span></div>
+    </aside>
+
+    <section class="panel reader" id="reader"></section>
+
+    <aside class="panel notes">
+      <h2 class="panel-title">NOTAS DO INVESTIGADOR</h2>
+      <textarea id="notes" placeholder="Anote nomes, datas, códigos..."></textarea>
+      <div class="pinned-section">
+        <div class="pinned-header"><span>PISTAS FIXADAS</span><span id="pinned-count">0</span></div>
+        <ul id="pinned-list" class="pinned-list"></ul>
+      </div>
+      <div class="notes-footer"><span id="notes-status">salvo automaticamente</span></div>
+    </aside>
+  </main>
+
+  <!-- DOS BAR -->
+  <footer class="dos-bar">
+    <span><b>H</b> Ajuda</span>
+    <span><b>/</b> Buscar</span>
+    <span><b>N</b> Notas</span>
+    <span><b>L</b> Log</span>
+    <span><b>T</b> Terminal</span>
+    <span><b>C</b> Comparar</span>
+    <span><b>D</b> Deduzir</span>
+    <span><b>M</b> Mapa</span>
+    <span class="dos-bar-right" id="dos-bar-right">—</span>
+  </footer>
+
+  <!-- MODAL -->
+  <div id="modal" class="modal" hidden>
+    <div class="modal-box" role="dialog" aria-modal="true">
+      <div class="modal-head">
+        <span id="modal-title"></span>
+        <button id="modal-close" class="btn-ghost" type="button">FECHAR</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="sr-announcer" class="sr-only" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html> 

@@ -1,0 +1,6 @@
+{
+  "casos": [
+    { "id": "setor4", "titulo": "Incidente Setor 4", "arquivo": "setor4/casos.json", "disponivel": true },
+    { "id": "caso2", "titulo": "Caso 2 — Em breve", "arquivo": null, "disponivel": false }
+  ]
+}

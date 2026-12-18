@@ -1,0 +1,9 @@
+{
+  "app.title": "DEAD ARCHIVE",
+  "search.placeholder": "> search id, title or keyword...",
+  "btn.log": "LOG", "btn.timeline": "TIMELINE", "btn.map": "MAP",
+  "btn.interrogate": "INTERROGATE", "btn.tools": "TOOLS", "btn.trash": "TRASH",
+  "btn.report": "REPORT", "btn.help": "HELP", "btn.terminal": "TERMINAL",
+  "msg.denied": "ACCESS DENIED", "msg.unlocked": "ACCESS GRANTED",
+  "msg.cooldown": "SYSTEM COOLDOWN", "msg.locked": "LOCKED"
+}
